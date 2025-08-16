@@ -1,0 +1,44 @@
+[
+    {
+        "id": 7,
+        "name": "Coca-Cola",
+        "price": 34,
+        "image": "images/coke.jpg",
+        "description": "The classic and refreshing taste of Coca-Cola, perfect for any occasion."
+    },
+    {
+        "id": 8,
+        "name": "Mountain Dew",
+        "price": 32,
+        "image": "images/mtndew.jpg",
+        "description": "A bold citrus-flavored soda packed with energy and excitement."
+    },
+    {
+        "id": 9,
+        "name": "Sprite",
+        "price": 29,
+        "image": "images/sprite.jpg",
+        "description": "Crisp and clean lemon-lime soda with a refreshing taste."
+    },
+    {
+        "id": 10,
+        "name": "Mug Rootbeer",
+        "price": 27,
+        "image": "images/rootbeer.jpg",
+        "description": "Rich, creamy, and smooth root beer for a classic soda experience."
+    },
+    {
+        "id": 11,
+        "name": "Sparkling Water",
+        "price": 50,
+        "image": "images/water.jpg",
+        "description": "Effervescent sparkling water that’s crisp and pure, perfect for hydration."
+    },
+    {
+        "id": 12,
+        "name": "7up",
+        "price": 26,
+        "image": "images/7up.jpg",
+        "description": "The refreshing lemon-lime soda with a clean, crisp flavor."
+    }
+]

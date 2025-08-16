@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div class="container">
+    <div class="checkoutLayout">
+
+        
+        <div class="returnCart">
+            <a href="/">Back to Shopping</a>
+            <h1>List Product in Cart</h1>
+            <div class="list">
+
+                <div class="item">
+                    <img src="images/1.webp">
+                    <div class="info">
+                        <div class="name">PRODUCT 1</div>
+                        <div class="price">₱22/1 product</div>
+                    </div>
+                    <div class="quantity">5</div>
+                    <div class="returnPrice">$433.3</div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="right">
+            <h1>Checkout</h1>
+
+            <div class="form">
+                <div class="group">
+                    <label for="name">Full Name</label>
+                    <input type="text" name="name" id="name">
+                </div>
+    
+                <div class="group">
+                    <label for="phone">Phone Number</label>
+                    <input type="text" name="phone" id="phone">
+                </div>
+    
+                <div class="group">
+                    <label for="address">Address</label>
+                    <input type="text" name="address" id="address">
+                </div>
+    
+                <div class="group">
+                    <label for="country">Country</label>
+                    <select name="country" id="country">
+                        <option value="">Choose..</option>
+                        <option value="philippines">Philippines</option>
+                        <option value="united-kingdom">United Kingdom</option>
+                        <option value="united-states">United States</option>
+                        <option value="canada">Canada</option>
+                        <option value="australia">Australia</option>
+                    </select>
+                </div>
+                
+                <div class="group">
+                    <label for="city">City</label>
+                    <select name="city" id="city">
+                        <option value="">Choose..</option>
+                        <!-- Philippines Cities -->
+                        <option value="manila" data-country="philippines">Manila</option>
+                        <option value="cebu" data-country="philippines">Cebu</option>
+                        <option value="davao" data-country="philippines">Davao</option>
+                        <option value="makati" data-country="philippines">Makati</option>
+                        
+                        <!-- United Kingdom Cities -->
+                        <option value="london" data-country="united-kingdom">London</option>
+                        <option value="manchester" data-country="united-kingdom">Manchester</option>
+                        <option value="birmingham" data-country="united-kingdom">Birmingham</option>
+                        
+                        <!-- United States Cities -->
+                        <option value="new-york" data-country="united-states">New York</option>
+                        <option value="los-angeles" data-country="united-states">Los Angeles</option>
+                        <option value="chicago" data-country="united-states">Chicago</option>
+                        
+                        <!-- Canada Cities -->
+                        <option value="toronto" data-country="canada">Toronto</option>
+                        <option value="vancouver" data-country="canada">Vancouver</option>
+                        <option value="montreal" data-country="canada">Montreal</option>
+                        
+                        <!-- Australia Cities -->
+                        <option value="sydney" data-country="australia">Sydney</option>
+                        <option value="melbourne" data-country="australia">Melbourne</option>
+                        <option value="brisbane" data-country="australia">Brisbane</option>
+                    </select>
+                </div>
+                
+            </div>
+            <div class="return">
+                <div class="row">
+                    <div>Total Quantity</div>
+                    <div class="totalQuantity">70</div>
+                </div>
+                <div class="row">
+                    <div>Total Price</div>
+                    <div class="totalPrice">₱900</div>
+                </div>
+            </div>
+            
+            <button class="buttonCheckout">CHECKOUT</button>
+            
+            <!-- Success Prompt -->
+<div class="successPrompt" id="successPrompt">
+    <div class="promptContent">
+        <h2>Order Placed Successfully!</h2>
+        <p>Thank you for your purchase.</p>
+        <button onclick="closePrompt()">Close</button>
+    </div>
+</div>
+
+        
+        </div>
+    </div>
+</div>
+
+
+<script src="checkout.js"></script>
+
+</body>
+</html>

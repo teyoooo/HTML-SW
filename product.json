@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "CheeseBurger Deluxe",
+        "price": 120,
+        "image": "images/cheeseburgerdeluxe.jpg",
+        "description": "A juicy cheeseburger topped with fresh lettuce, tomatoes, onions, and our special deluxe sauce."
+    },
+    {
+        "id": 2,
+        "name": "Baconator Jr.",
+        "price": 130,
+        "image": "images/baconatorsolo.jpg",
+        "description": "A smaller version of our classic Baconator, stacked with crispy bacon and melty cheese."
+    },
+    {
+        "id": 3,
+        "name": "Baconator Sr.",
+        "price": 200,
+        "image": "images/baconatordouble.jpg",
+        "description": "The ultimate bacon lover's dream, featuring double patties, double cheese, and layers of crispy bacon."
+    },
+    {
+        "id": 4,
+        "name": "Bacon Cheeseburger",
+        "price": 100,
+        "image": "images/baconcheeseburger.jpg",
+        "description": "Classic cheeseburger with a twist: crispy bacon added for an extra punch of flavor."
+    },
+    {
+        "id": 5,
+        "name": "Bacon Mushroom Melt",
+        "price": 150,
+        "image": "images/baconmushroommelt.jpg",
+        "description": "Savor the rich combination of melted cheese, crispy bacon, and sautéed mushrooms."
+    },
+    {
+        "id": 6,
+        "name": "Triple Baby Pro Max",
+        "price": 590,
+        "image": "images/triplebaby.jpg",
+        "description": "Our largest burger yet! Triple patties, triple cheese, and triple the fun. A true feast for burger lovers."
+    }
+]

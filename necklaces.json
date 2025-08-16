@@ -1,0 +1,44 @@
+[
+    {
+        "id": 13,
+        "name": "Potato Wedges",
+        "price": 300,
+        "image": "images/potatowedges.jpg",
+        "description": "Thick-cut potato wedges seasoned to perfection, crispy on the outside and soft on the inside."
+    },
+    {
+        "id": 14,
+        "name": "Steak Fries",
+        "price": 230,
+        "image": "images/steakfries.jpg",
+        "description": "Chunky and hearty steak fries, perfect for dipping and snacking."
+    },
+    {
+        "id": 15,
+        "name": "Shoestring Fries",
+        "price": 215,
+        "image": "images/shoestringfires.jpg",
+        "description": "Thin, crispy fries seasoned lightly for that classic fries experience."
+    },
+    {
+        "id": 16,
+        "name": "Tater Tots",
+        "price": 260,
+        "image": "images/tatertots.jpg",
+        "description": "Golden-brown tater tots, crispy on the outside and tender inside."
+    },
+    {
+        "id": 17,
+        "name": "Tornado Fries",
+        "price": 400,
+        "image": "images/tornadofries.jpg",
+        "description": "A fun spiral of crispy fries, fried to golden perfection."
+    },
+    {
+        "id": 18,
+        "name": "Waffle Fries",
+        "price": 360,
+        "image": "images/wafflefries.jpg",
+        "description": "Deliciously seasoned waffle-cut fries with a unique texture and flavor."
+    }
+]
